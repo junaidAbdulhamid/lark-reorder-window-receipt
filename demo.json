@@ -1,0 +1,12 @@
+{
+  "on_hand": 25,
+  "demand": [10, 14, 14, 10],
+  "inbound": [
+    {"id": "early", "day": 2, "units": 6, "confirmed": true},
+    {"id": "after-first-shortfall", "day": 4, "units": 20, "confirmed": true},
+    {"id": "unconfirmed", "day": 1, "units": 30, "confirmed": false}
+  ],
+  "case_pack": 12,
+  "unit_cents": 700,
+  "approval_cents": 7500
+}
